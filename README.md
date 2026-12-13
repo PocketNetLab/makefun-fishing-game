@@ -12,6 +12,9 @@ as you can — deeper casts hide rarer, harder-fighting fish.
 - Score, catch basket, countdown, best score in localStorage
 - Canvas-drawn night pond scene, no network calls, no external assets
 
-[![make.fun bounty](https://make.fun/badge.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
 
 Entry for the make.fun bounty: https://make.fun/bounty/best-fishing-game-20261213-1200
+
+[![make.fun bounty](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/PocketNetLab/makefun-fishing-game/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/PocketNetLab/makefun-fishing-game/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
