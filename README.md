@@ -11,3 +11,7 @@ as you can — deeper casts hide rarer, harder-fighting fish.
 - 5 species with rarity, weight, points and fight strength
 - Score, catch basket, countdown, best score in localStorage
 - Canvas-drawn night pond scene, no network calls, no external assets
+
+[![make.fun bounty](https://make.fun/badge.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+
+Entry for the make.fun bounty: https://make.fun/bounty/best-fishing-game-20261213-1200
