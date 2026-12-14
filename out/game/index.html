@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moonlit Pond — a 90-second fishing game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="pond" width="960" height="600"></canvas>
+  <section id="hud">
+    <div class="stat"><span class="label">Time</span><span id="clock">90</span></div>
+    <div class="stat"><span class="label">Score</span><span id="score">0</span></div>
+    <div class="stat"><span class="label">Caught</span><span id="caught">0</span></div>
+    <div class="stat"><span class="label">Best</span><span id="best">0</span></div>
+  </section>
+  <section id="panel">
+    <h1>Moonlit Pond</h1>
+    <p id="hint">Hold to charge your cast, release to throw. Deeper water hides rarer fish.</p>
+    <div id="meter"><div id="meter-fill"></div><div id="meter-zone"></div></div>
+    <ul id="log"></ul>
+    <button id="start">Start fishing</button>
+  </section>
+</main>
+<script type="module" src="game.js"></script>
+</body>
+</html>

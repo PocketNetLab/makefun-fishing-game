@@ -1,17 +1,17 @@
 # Moonlit Pond
 
-An offline browser fishing game in a single `main.ts`. You have 90 seconds
-on a moonlit dock: charge your cast, hook the bite, and land as many fish
-as you can — deeper casts hide rarer, harder-fighting fish.
+A 90-second fishing game under a full moon, in plain HTML/CSS/JS under
+`game/` — no build step, no network, no assets. Open `game/index.html`
+in desktop Chrome and play.
 
-- Hold (mouse / touch / Space) to charge cast power, release to throw;
-  cast depth shifts the odds from bluegill toward golden koi
-- Reaction bite window, then a tension-needle reeling minigame
-  (hold raises tension, release lowers it; snap or slack loses the fish)
+- Hold (mouse / touch / Space) to charge your cast, release to throw;
+  cast depth decides what can bite — bluegill by the dock, golden koi
+  in the deep middle
+- Watch the bobber, press fast when it plunges, then work the tension
+  needle: hold to reel, ease off before the line snaps or goes slack
 - 5 species with rarity, weight, points and fight strength
-- Score, catch basket, countdown, best score in localStorage
-- Canvas-drawn night pond scene, no network calls, no external assets
-
+- Score, catch log, countdown and a best score kept in localStorage
+- Canvas-drawn night pond: moon, lantern dock, ripples and splash
 
 Entry for the make.fun bounty: https://make.fun/bounty/best-fishing-game-20261213-1200
 
